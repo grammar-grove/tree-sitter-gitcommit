@@ -35,4 +35,4 @@ pins commits by SHA.
 
 [MIT](LICENSE), with the upstream authors' copyright retained. The translated status messages in `grammar.js` come from
 [git](https://git-scm.com)'s translation files (GPL-2.0); they are short interface strings needed to match git's output,
-and the MIT license claims no copyright in them.
+and the MIT license claims no copyright in them. See [NOTICE](NOTICE).
