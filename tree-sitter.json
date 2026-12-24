@@ -4,17 +4,18 @@
     {
       "name": "gitcommit",
       "camelcase": "gitcommit",
-      "title": "gitcommit",
+      "title": "Git Commit",
       "scope": "source.gitcommit",
-      "file-types": [
-        "COMMIT_EDITMSG"
-      ],
+      "file-types": ["COMMIT_EDITMSG"],
       "injection-regex": "^gitcommit$",
-      "class-name": "TreeSitterGitcommit"
+      "class-name": "TreeSitterGitcommit",
+      "path": ".",
+      "highlights": "queries/highlights.scm",
+      "injections": "queries/injections.scm"
     }
   ],
   "metadata": {
-    "version": "0.5.0",
+    "version": "0.5.1",
     "license": "MIT",
     "description": "A tree-sitter grammar for git commit messages",
     "authors": [
@@ -25,16 +26,7 @@
       }
     ],
     "links": {
-      "repository": "https://github.com/gbprod/tree-sitter-gitcommit"
+      "repository": "https://github.com/grammar-grove/tree-sitter-gitcommit"
     }
-  },
-  "bindings": {
-    "c": true,
-    "go": true,
-    "node": true,
-    "python": true,
-    "rust": true,
-    "swift": true,
-    "zig": false
   }
 }

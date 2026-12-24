@@ -18,7 +18,7 @@ const BREAKING_CHANGE = /BREAKING[- ]CHANGE[ ]*[:\uff1a] /;
 const BREAKING_CHANGE_VALUE = /[^\n\r]+(\r?\n [^\n\r]+)*/;
 
 module.exports = grammar({
-  name: 'gitcommit',
+  name: "gitcommit",
   extras: () => [],
 
   externals: ($) => [$._conventional_type, $._trailer_value],
@@ -30,62 +30,45 @@ module.exports = grammar({
         optional(seq(seq($.subject, NEWLINE), repeat($.comment))),
         optional(seq(NEWLINE, alias(repeat($._body_line), $.message))),
         optional($._generated_comments),
-        optional($._scissor)
+        optional($._scissor),
       ),
 
     subject: ($) =>
       seq(
-        optional(
-          seq(alias(choice('fixup!', 'amend!'), $.subject_prefix), WHITESPACE)
-        ),
-        choice(seq(NOT_A_COMMENT, ANYTHING_OR_NONE), seq($.prefix, ANYTHING))
+        optional(seq(alias(choice("fixup!", "amend!"), $.subject_prefix), WHITESPACE)),
+        choice(seq(NOT_A_COMMENT, ANYTHING_OR_NONE), seq($.prefix, ANYTHING)),
       ),
 
     prefix: ($) =>
       seq(
         alias($._conventional_type, $.type),
-        optional(seq('(', alias(SCOPE, $.scope), ')')),
-        optional('!'),
-        alias(/[:\uff1a]/, ':')
+        optional(seq("(", alias(SCOPE, $.scope), ")")),
+        optional("!"),
+        alias(/[:\uff1a]/, ":"),
       ),
 
-    _body_line: ($) =>
-      choice($.message_line, $.breaking_change, $.trailer, $.comment, NEWLINE),
+    _body_line: ($) => choice($.message_line, $.breaking_change, $.trailer, $.comment, NEWLINE),
 
     message_line: () => seq(seq(NOT_A_COMMENT, ANYTHING_OR_NONE)),
 
-    trailer: ($) =>
-      seq(
-        alias(TRAILER_TOKEN, $.token),
-        optional(alias(TRAILER_VALUE, $.value))
-      ),
+    trailer: ($) => seq(alias(TRAILER_TOKEN, $.token), optional(alias(TRAILER_VALUE, $.value))),
 
     breaking_change: ($) =>
       seq(
         // BREAKING_CHANGE conflicts with TRAILER_TOKEN, an so requires higher
         // lexical precedence
         alias(token(prec(1, BREAKING_CHANGE)), $.token),
-        optional(alias(BREAKING_CHANGE_VALUE, $.value))
+        optional(alias(BREAKING_CHANGE_VALUE, $.value)),
       ),
 
     comment: ($) =>
-      seq(
-        '#',
-        optional(WHITESPACE),
-        optional(
-          choice(alias(COMMENT_TITLE, $.title), token(prec(-1, COMMENT)))
-        )
-      ),
-    _generated_comments: ($) =>
-      seq(
-        $._generated_comment_separator,
-        repeat(choice($.generated_comment, NEWLINE))
-      ),
+      seq("#", optional(WHITESPACE), optional(choice(alias(COMMENT_TITLE, $.title), token(prec(-1, COMMENT))))),
+    _generated_comments: ($) => seq($._generated_comment_separator, repeat(choice($.generated_comment, NEWLINE))),
 
     generated_comment: ($) =>
       choice(
         seq(/#\t/, $._change),
-        seq('#    ', $.rebase_command),
+        seq("#    ", $.rebase_command),
         seq(
           /#[ ]*/,
           optional(
@@ -98,14 +81,11 @@ module.exports = grammar({
               $._detached_head,
               $._rebasing,
               $._interactive_rebasing,
-              seq(
-                alias(token(prec(-1, GENERATED_COMMENT_TITLE)), $.title),
-                optional(alias(COMMENT, $.value))
-              ),
-              token(prec(-2, COMMENT))
-            )
-          )
-        )
+              seq(alias(token(prec(-1, GENERATED_COMMENT_TITLE)), $.title), optional(alias(COMMENT, $.value))),
+              token(prec(-2, COMMENT)),
+            ),
+          ),
+        ),
       ),
 
     _onbranch: ($) =>
@@ -138,10 +118,10 @@ module.exports = grammar({
             "현재 브랜치 "
             // end onbranch
           ),
-          $.text
+          $.text,
         ),
         alias(BRANCH_NAME, $.branch),
-        NEWLINE
+        NEWLINE,
       ),
 
     branch: () => BRANCH_NAME,
@@ -195,22 +175,14 @@ module.exports = grammar({
             "# 변경 사항에 대한 커밋 메시지를 입력하십시오. '#' 문자로 시작하는"
             // end generated_comment_separator
           ),
-          $.generated_comment
+          $.generated_comment,
         ),
-        NEWLINE
+        NEWLINE,
       ),
 
-    _change: ($) =>
-      choice(
-        seq(optional($.change), optional(WHITESPACE), $._filepath),
-        token(prec(-1, ANYTHING))
-      ),
+    _change: ($) => choice(seq(optional($.change), optional(WHITESPACE), $._filepath), token(prec(-1, ANYTHING))),
 
-    change: ($) =>
-      field(
-        'kind',
-        choice($.new, $.modified, $.renamed, $.deleted, $.typechange)
-      ),
+    change: ($) => field("kind", choice($.new, $.modified, $.renamed, $.deleted, $.typechange)),
 
     new: () =>
       // prettier-ignore
@@ -353,52 +325,38 @@ module.exports = grammar({
       seq(
         alias(FILEPATH, $.filepath),
         optional(WHITESPACE),
-        optional(
-          seq(alias('->', $.arrow), WHITESPACE, alias(FILEPATH, $.filepath))
-        ),
-        optional(alias(token(prec(-1, ANYTHING)), $.annotation))
+        optional(seq(alias("->", $.arrow), WHITESPACE, alias(FILEPATH, $.filepath))),
+        optional(alias(token(prec(-1, ANYTHING)), $.annotation)),
       ),
 
     _scissor: ($) => seq(alias(SCISSORS, $.scissor), $.diff),
 
     _scissor_generated_comment: ($) =>
-      seq(
-        '#',
-        optional(
-          choice(
-            alias(GENERATED_COMMENT_TITLE, $.title),
-            token(prec(-1, ANYTHING))
-          )
-        )
-      ),
+      seq("#", optional(choice(alias(GENERATED_COMMENT_TITLE, $.title), token(prec(-1, ANYTHING))))),
 
     diff: ($) =>
       repeat1(
-        choice(
-          alias($._scissor_generated_comment, $.generated_comment),
-          seq(/[^#]/, optional(ANYTHING)),
-          NEWLINE
-        )
+        choice(alias($._scissor_generated_comment, $.generated_comment), seq(/[^#]/, optional(ANYTHING)), NEWLINE),
       ),
 
     rebase_command: () =>
       seq(
         choice(
-          'pick',
-          'edit',
-          'squash',
-          'merge',
-          'fixup',
-          'drop',
-          'reword',
-          'exec',
-          'label',
-          'reset',
-          'break',
-          'merge',
-          'update-ref'
+          "pick",
+          "edit",
+          "squash",
+          "merge",
+          "fixup",
+          "drop",
+          "reword",
+          "exec",
+          "label",
+          "reset",
+          "break",
+          "merge",
+          "update-ref",
         ),
-        ANYTHING
+        ANYTHING,
       ),
 
     _uptodate: ($) =>
@@ -571,10 +529,10 @@ module.exports = grammar({
             "開頭指標分離於 "
             // end detached_head
           ),
-          $.text
+          $.text,
         ),
         alias($._commit, $.branch),
-        NEWLINE
+        NEWLINE,
       ),
 
     _rebasing: ($) =>

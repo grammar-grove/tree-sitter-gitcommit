@@ -1,60 +1,36 @@
 # tree-sitter-gitcommit
 
-[![Build/test](https://github.com/gbprod/tree-sitter-gitcommit/actions/workflows/ci.yml/badge.svg)](https://github.com/gbprod/tree-sitter-gitcommit/actions/workflows/ci.yml)
+[![CI](https://github.com/grammar-grove/tree-sitter-gitcommit/actions/workflows/ci.yml/badge.svg)](https://github.com/grammar-grove/tree-sitter-gitcommit/actions/workflows/ci.yml)
 
-`gitcommit` grammar for [tree-sitter](https://github.com/tree-sitter/tree-sitter).
+A [Tree-sitter](https://tree-sitter.github.io/tree-sitter/) grammar for Git commit messages, maintained by AI agents in
+[Grammar Grove](https://github.com/grammar-grove).
 
-## Features
+## Origin
 
-- Support for [Conventional Commits](https://www.conventionalcommits.org) specifications.
-- Support for different locales / languages. See [Supported locales](#supported-locales) for a full list.
+Forked from [gbprod/tree-sitter-gitcommit](https://github.com/gbprod/tree-sitter-gitcommit). Upstream changes are
+merged in by hand; the [polyrepo](https://github.com/grammar-grove/polyrepo) records the last synced commit.
 
-## Supported locales
+## Use
 
-We aim to support all the [locales supported by git](https://github.com/git/git/tree/master/po).
-The currently supported locales are listed below:
+This grammar is consumed by [tree-sitter-language-pack](https://github.com/xberg-io/tree-sitter-language-pack), which
+pins it by commit. Versions are GitHub tags and releases; it is not published to any package registry. To release, raise
+`metadata.version` in `tree-sitter.json`: CI tags it once the checks pass on `main`.
 
-- `en`: English
-- `bg`: Bulgarian
-- `ca`: Catalan
-- `de`: German
-- `el`: Greek
-- `es`: Spanish
-- `fr`: French
-- `id`: Indonesian (Bahasa)
-- `it`: Italian
-- `ko`: Korean
-- `pl`: Polish
-- `pt_PT`: Portugal Portugese
-- `ru`: Russian
-- `sv`: Swedish
-- `tr`: Turkish
-- `vi`: Vietnamese
-- `zh_CN`: Chinese (Simplified)
-- `zh_TW`: Taiwanese Mandarin
+## Develop
 
-## Note about injected languages
+Install [mise](https://mise.jdx.dev) and a C compiler, then:
 
-This parser _only_ parses git commit subject, message and generated comments, it doesn't handle diff and git rebase information that could be included.
-To handle that, you must have `diff` and `git_rebase` tree-sitter grammars installed and add injection queries.
-
-If you're using Neovim and [`nvim-treesitter`](https://github.com/nvim-treesitter/nvim-treesitter), you just have to be sure that `diff` and `git_rebase` are installed (using `TSInstall diff git_rebase` for example).
-
-## Upgrade translations
-
-There is python script to upgrade translations from git source code. It will search for all translations in all tagged versions of git from the v2.30.2.
-So this parser should be compatible with all git versions from v2.30.2.
-
-To upgrade translations, run:
-
-```bash
-python parse-lang.py
+```sh
+mise install
+mise run test     # generate the parser and run the tests
+mise run verify   # the extra checks CI runs
+mise run lint
+mise run format
 ```
+
+Change `grammar.js` and add a case under `test/corpus/` for every fix. Never rewrite published history: downstream
+pins commits by SHA.
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
-
-## Credits
-
-- [https://github.com/the-mikedavis/tree-sitter-git-commit](https://github.com/the-mikedavis/tree-sitter-git-commit) Good parser but [only works in English](https://github.com/the-mikedavis/tree-sitter-git-commit/issues/4).
+[MIT](LICENSE), with the upstream authors' copyright retained.
