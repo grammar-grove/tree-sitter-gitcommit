@@ -21,3 +21,11 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
+
+--------------------------------------------------------------------------------
+
+The translated git status messages in grammar.js are generated from the
+translation files of git (https://git-scm.com), which is distributed under the
+GNU General Public License version 2. They are short interface strings, included
+so that the parser matches git's output. The MIT License above claims no
+copyright in them.
