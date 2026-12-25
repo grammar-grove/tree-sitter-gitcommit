@@ -132,3 +132,23 @@ key: This is a very long value, with spaces and that will overflow the line size
     (trailer
       (token)
       (value))))
+
+==============================
+Single character trailer value
+==============================
+subject
+
+Ref: 1
+BREAKING CHANGE: y
+
+---
+
+(source
+  (subject)
+  (message
+    (trailer
+      (token)
+      (value))
+    (breaking_change
+      (token)
+      (value))))

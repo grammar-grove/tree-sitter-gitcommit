@@ -75,3 +75,16 @@ Comment title
     (comment
       (title))
     (comment)))
+
+====================================
+Last comment without a final newline
+====================================
+subject
+
+#14985 caused it
+---
+
+(source
+  (subject)
+  (message
+    (comment)))

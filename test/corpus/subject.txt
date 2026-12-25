@@ -321,3 +321,12 @@ featx: not a prefix
 
 (source
   (subject))
+
+===============================
+Subject without a final newline
+===============================
+subject
+---
+
+(source
+  (subject))

@@ -9,6 +9,8 @@ const FILEPATH = /\S+/;
 const WHITESPACE = /[\f\v ]+/;
 const SCOPE = /[^\n\r\(\)]+/;
 const COMMENT = /[^\n\r]*\r?\n/;
+// A comment that may end the file without a newline.
+const LAST_COMMENT = /[^\n\r]*\r?\n|[^\n\r]+/;
 const COMMENT_TITLE = /[^\n\r:\uff1a]+[:\uff1a]\s*\r?\n/;
 const TRAILER_TOKEN = /[a-zA-Z-]+[ ]*[:\uff1a] /;
 const TRAILER_VALUE = /[^\n\r]+(\r?\n [^\n\r]+)*/;
@@ -25,12 +27,16 @@ module.exports = grammar({
 
   rules: {
     source: ($) =>
-      seq(
-        repeat($.comment),
-        optional(seq(seq($.subject, NEWLINE), repeat($.comment))),
-        optional(seq(NEWLINE, alias(repeat($._body_line), $.message))),
-        optional($._generated_comments),
-        optional($._scissor),
+      choice(
+        // A subject at the end of a file that lacks its final newline.
+        seq(repeat($.comment), $.subject),
+        seq(
+          repeat($.comment),
+          optional(seq($.subject, NEWLINE, repeat($.comment))),
+          optional(seq(NEWLINE, alias(repeat($._body_line), $.message))),
+          optional($._generated_comments),
+          optional($._scissor),
+        ),
       ),
 
     subject: ($) =>
@@ -51,18 +57,18 @@ module.exports = grammar({
 
     message_line: () => seq(seq(NOT_A_COMMENT, ANYTHING_OR_NONE)),
 
-    trailer: ($) => seq(alias(TRAILER_TOKEN, $.token), optional(alias(TRAILER_VALUE, $.value))),
+    trailer: ($) => seq(alias(TRAILER_TOKEN, $.token), optional(alias(token(prec(1, TRAILER_VALUE)), $.value))),
 
     breaking_change: ($) =>
       seq(
         // BREAKING_CHANGE conflicts with TRAILER_TOKEN, an so requires higher
         // lexical precedence
         alias(token(prec(1, BREAKING_CHANGE)), $.token),
-        optional(alias(BREAKING_CHANGE_VALUE, $.value)),
+        optional(alias(token(prec(1, BREAKING_CHANGE_VALUE)), $.value)),
       ),
 
     comment: ($) =>
-      seq("#", optional(WHITESPACE), optional(choice(alias(COMMENT_TITLE, $.title), token(prec(-1, COMMENT))))),
+      seq("#", optional(WHITESPACE), optional(choice(alias(COMMENT_TITLE, $.title), token(prec(-1, LAST_COMMENT))))),
     _generated_comments: ($) => seq($._generated_comment_separator, repeat(choice($.generated_comment, NEWLINE))),
 
     generated_comment: ($) =>

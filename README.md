@@ -16,6 +16,14 @@ This grammar is consumed by [tree-sitter-language-pack](https://github.com/xberg
 pins it by commit. Versions are GitHub tags and releases; it is not published to any package registry. To release, raise
 `metadata.version` in `tree-sitter.json`: CI tags it once the checks pass on `main`.
 
+## Limitations
+
+- A body that starts on the line after the subject, with no blank line, is an error. Git accepts it; the grammar
+  reports it on purpose, as the convention asks for the blank line.
+- A conventional prefix with no description (`feat:`) is an error, also on purpose.
+- Comments must start with `#`. A repository that sets `core.commentChar` to another character is not recognized, as
+  the grammar cannot see git's configuration.
+
 ## Develop
 
 Install [mise](https://mise.jdx.dev) and a C compiler, then:
