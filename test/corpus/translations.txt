@@ -1,0 +1,2123 @@
+================================================================================
+Translated separators
+================================================================================
+subject
+
+# Ange incheckningsmeddelandet för dina ändringar. Rader som inleds
+# Bitte geben Sie eine Commit-Beschreibung für Ihre Änderungen ein. Zeilen, die
+# Bitte geben Sie eine Commit-Beschreibung für Ihre Änderungen ein. Zeilen,
+# Cuir isteach an teachtaireacht tiomanta le haghaidh d'athruithe. Línte ag tosú
+# Hãy nhập vào các thông tin để giải thích các thay đổi của bạn. Những dòng được
+# Hãy nhập vào các thông tin để giải thích các thay đổi của bạn. Những
+# Immetti il messaggio di commit per le modifiche. Le righe che iniziano
+# Introduza a mensagem de commit das suas alterações.
+# Introduzia a mensagem de commit das suas alterações.
+# Introduïu el missatge de comissió dels vostres canvis.
+# Introduïu el missatge de comissió pels vostres canvis. Es mantindran
+# Introduïu el missatge de comissió per als vostres canvis. 
+# Introduïu el missatge de comissió per als vostres canvis.
+# Lütfen değişiklikleriniz için bir işleme iletisi girin. '#' ile başlayan
+# Mohon masukkan pesan komit untuk perubahan Anda. Baris yang diawali
+# Please enter the commit message for your changes. Lines starting
+# Podaj komunikat zapisu swoich zmian. Wiersze zaczynające się
+# Por favor ingresa el mensaje del commit para tus cambios. Las
+# Por favor, introduz a mensagem de memória das tuas alterações.
+# Veuillez saisir le message de validation pour vos modifications. Les lignes commençant
+# Veuillez saisir le message de validation pour vos modifications. Les lignes
+# Παρακαλώ εισάγετε το μήνυμα υποβολής για τις αλλαγές σας. Οι γραμμές που αρχίζουν
+# Будь ласка, введіть допис до коміту для ваших змін. Рядки, що починаються з
+# Въведете съобщението за подаване на промѐните.  Редовете, които започват
+# Въведете съобщението за подаване на промѐните.  Редовете, които
+# Въведете съобщението за подаване на промените.  Редовете, които започват
+# Пожалуйста, введите сообщение коммита для ваших изменений. Строки,
+# 請為您的變更輸入提交說明。以 '#' 開始的行將被保留，如果您原意
+# 請為您的變更輸入提交說明。以 '#' 開始的行將被忽略，而一個空的提交
+# 請輸入描述您變更的提交訊息。
+# 請輸入描述您變更的提交訊息。會保留開頭是
+# 請輸入描述您變更的提交訊息。會保留開頭是「#」
+# 請輸入描述您變更的提交訊息。開頭是「#」
+# 請輸入描述您變更的提交訊息。開頭是「#」的列
+# 请为您的变更输入提交说明。以 '#' 开始的行将被保留，如果您原意
+# 请为您的变更输入提交说明。以 '#' 开始的行将被保留，如果您愿意
+# 请为您的变更输入提交说明。以 '#' 开始的行将被忽略。
+# 请为您的变更输入提交说明。以 '#' 开始的行将被忽略，而一个空的提交
+# 변경 사항에 대한 커밋 메시지를 입력하십시오. '#' 문자로 시작하는
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment)
+  (generated_comment)
+  (generated_comment)
+  (generated_comment)
+  (generated_comment)
+  (generated_comment)
+  (generated_comment)
+  (generated_comment)
+  (generated_comment)
+  (generated_comment)
+  (generated_comment)
+  (generated_comment)
+  (generated_comment)
+  (generated_comment)
+  (generated_comment)
+  (generated_comment)
+  (generated_comment)
+  (generated_comment)
+  (generated_comment)
+  (generated_comment)
+  (generated_comment)
+  (generated_comment)
+  (generated_comment)
+  (generated_comment)
+  (generated_comment)
+  (generated_comment)
+  (generated_comment)
+  (generated_comment)
+  (generated_comment)
+  (generated_comment)
+  (generated_comment)
+  (generated_comment)
+  (generated_comment)
+  (generated_comment)
+  (generated_comment)
+  (generated_comment)
+  (generated_comment)
+  (generated_comment)
+  (generated_comment))
+
+================================================================================
+Separator: Ange incheckningsmeddelandet för dina
+================================================================================
+subject
+
+# Ange incheckningsmeddelandet för dina ändringar. Rader som inleds
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment))
+
+================================================================================
+Separator: Bitte geben Sie eine Commit-Beschreibu
+================================================================================
+subject
+
+# Bitte geben Sie eine Commit-Beschreibung für Ihre Änderungen ein. Zeilen, die
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment))
+
+================================================================================
+Separator: Bitte geben Sie eine Commit-Beschreibu
+================================================================================
+subject
+
+# Bitte geben Sie eine Commit-Beschreibung für Ihre Änderungen ein. Zeilen,
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment))
+
+================================================================================
+Separator: Cuir isteach an teachtaireacht tiomant
+================================================================================
+subject
+
+# Cuir isteach an teachtaireacht tiomanta le haghaidh d'athruithe. Línte ag tosú
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment))
+
+================================================================================
+Separator: Hãy nhập vào các thông tin để giải thí
+================================================================================
+subject
+
+# Hãy nhập vào các thông tin để giải thích các thay đổi của bạn. Những dòng được
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment))
+
+================================================================================
+Separator: Hãy nhập vào các thông tin để giải thí
+================================================================================
+subject
+
+# Hãy nhập vào các thông tin để giải thích các thay đổi của bạn. Những
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment))
+
+================================================================================
+Separator: Immetti il messaggio di commit per le
+================================================================================
+subject
+
+# Immetti il messaggio di commit per le modifiche. Le righe che iniziano
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment))
+
+================================================================================
+Separator: Introduza a mensagem de commit das sua
+================================================================================
+subject
+
+# Introduza a mensagem de commit das suas alterações.
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment))
+
+================================================================================
+Separator: Introduzia a mensagem de commit das su
+================================================================================
+subject
+
+# Introduzia a mensagem de commit das suas alterações.
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment))
+
+================================================================================
+Separator: Introduïu el missatge de comissió dels
+================================================================================
+subject
+
+# Introduïu el missatge de comissió dels vostres canvis.
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment))
+
+================================================================================
+Separator: Introduïu el missatge de comissió pels
+================================================================================
+subject
+
+# Introduïu el missatge de comissió pels vostres canvis. Es mantindran
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment))
+
+================================================================================
+Separator: Introduïu el missatge de comissió per
+================================================================================
+subject
+
+# Introduïu el missatge de comissió per als vostres canvis. 
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment))
+
+================================================================================
+Separator: Introduïu el missatge de comissió per
+================================================================================
+subject
+
+# Introduïu el missatge de comissió per als vostres canvis.
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment))
+
+================================================================================
+Separator: Lütfen değişiklikleriniz için bir işle
+================================================================================
+subject
+
+# Lütfen değişiklikleriniz için bir işleme iletisi girin. '#' ile başlayan
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment))
+
+================================================================================
+Separator: Mohon masukkan pesan komit untuk perub
+================================================================================
+subject
+
+# Mohon masukkan pesan komit untuk perubahan Anda. Baris yang diawali
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment))
+
+================================================================================
+Separator: Please enter the commit message for yo
+================================================================================
+subject
+
+# Please enter the commit message for your changes. Lines starting
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment))
+
+================================================================================
+Separator: Podaj komunikat zapisu swoich zmian. W
+================================================================================
+subject
+
+# Podaj komunikat zapisu swoich zmian. Wiersze zaczynające się
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment))
+
+================================================================================
+Separator: Por favor ingresa el mensaje del commi
+================================================================================
+subject
+
+# Por favor ingresa el mensaje del commit para tus cambios. Las
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment))
+
+================================================================================
+Separator: Por favor, introduz a mensagem de memó
+================================================================================
+subject
+
+# Por favor, introduz a mensagem de memória das tuas alterações.
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment))
+
+================================================================================
+Separator: Veuillez saisir le message de validati
+================================================================================
+subject
+
+# Veuillez saisir le message de validation pour vos modifications. Les lignes commençant
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment))
+
+================================================================================
+Separator: Veuillez saisir le message de validati
+================================================================================
+subject
+
+# Veuillez saisir le message de validation pour vos modifications. Les lignes
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment))
+
+================================================================================
+Separator: Παρακαλώ εισάγετε το μήνυμα υποβολής γ
+================================================================================
+subject
+
+# Παρακαλώ εισάγετε το μήνυμα υποβολής για τις αλλαγές σας. Οι γραμμές που αρχίζουν
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment))
+
+================================================================================
+Separator: Будь ласка, введіть допис до коміту дл
+================================================================================
+subject
+
+# Будь ласка, введіть допис до коміту для ваших змін. Рядки, що починаються з
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment))
+
+================================================================================
+Separator: Въведете съобщението за подаване на пр
+================================================================================
+subject
+
+# Въведете съобщението за подаване на промѐните.  Редовете, които започват
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment))
+
+================================================================================
+Separator: Въведете съобщението за подаване на пр
+================================================================================
+subject
+
+# Въведете съобщението за подаване на промѐните.  Редовете, които
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment))
+
+================================================================================
+Separator: Въведете съобщението за подаване на пр
+================================================================================
+subject
+
+# Въведете съобщението за подаване на промените.  Редовете, които започват
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment))
+
+================================================================================
+Separator: Пожалуйста, введите сообщение коммита
+================================================================================
+subject
+
+# Пожалуйста, введите сообщение коммита для ваших изменений. Строки,
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment))
+
+================================================================================
+Separator: 請為您的變更輸入提交說明。以 '#' 開始的行將被保留，如果您原意
+================================================================================
+subject
+
+# 請為您的變更輸入提交說明。以 '#' 開始的行將被保留，如果您原意
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment))
+
+================================================================================
+Separator: 請為您的變更輸入提交說明。以 '#' 開始的行將被忽略，而一個空的提交
+================================================================================
+subject
+
+# 請為您的變更輸入提交說明。以 '#' 開始的行將被忽略，而一個空的提交
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment))
+
+================================================================================
+Separator: 請輸入描述您變更的提交訊息。
+================================================================================
+subject
+
+# 請輸入描述您變更的提交訊息。
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment))
+
+================================================================================
+Separator: 請輸入描述您變更的提交訊息。會保留開頭是
+================================================================================
+subject
+
+# 請輸入描述您變更的提交訊息。會保留開頭是
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment))
+
+================================================================================
+Separator: 請輸入描述您變更的提交訊息。會保留開頭是「#」
+================================================================================
+subject
+
+# 請輸入描述您變更的提交訊息。會保留開頭是「#」
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment))
+
+================================================================================
+Separator: 請輸入描述您變更的提交訊息。開頭是「#」
+================================================================================
+subject
+
+# 請輸入描述您變更的提交訊息。開頭是「#」
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment))
+
+================================================================================
+Separator: 請輸入描述您變更的提交訊息。開頭是「#」的列
+================================================================================
+subject
+
+# 請輸入描述您變更的提交訊息。開頭是「#」的列
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment))
+
+================================================================================
+Separator: 请为您的变更输入提交说明。以 '#' 开始的行将被保留，如果您原意
+================================================================================
+subject
+
+# 请为您的变更输入提交说明。以 '#' 开始的行将被保留，如果您原意
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment))
+
+================================================================================
+Separator: 请为您的变更输入提交说明。以 '#' 开始的行将被保留，如果您愿意
+================================================================================
+subject
+
+# 请为您的变更输入提交说明。以 '#' 开始的行将被保留，如果您愿意
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment))
+
+================================================================================
+Separator: 请为您的变更输入提交说明。以 '#' 开始的行将被忽略。
+================================================================================
+subject
+
+# 请为您的变更输入提交说明。以 '#' 开始的行将被忽略。
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment))
+
+================================================================================
+Separator: 请为您的变更输入提交说明。以 '#' 开始的行将被忽略，而一个空的提交
+================================================================================
+subject
+
+# 请为您的变更输入提交说明。以 '#' 开始的行将被忽略，而一个空的提交
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment))
+
+================================================================================
+Separator: 변경 사항에 대한 커밋 메시지를 입력하십시오. '#' 문자로 시작하는
+================================================================================
+subject
+
+# 변경 사항에 대한 커밋 메시지를 입력하십시오. '#' 문자로 시작하는
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment))
+
+================================================================================
+Translated branch names
+================================================================================
+subject
+
+# Please enter the commit message for your changes. Lines starting
+# Ar bhrainse main
+# Auf Branch main
+# Em ramo main
+# En la branca main
+# En la rama main
+# Na gałęzi main
+# No ramo main
+# On branch main
+# Pada cabang main
+# På grenen main
+# Sul branch main
+# Sur la branche main
+# Trên nhánh main
+# Üzerinde bulunulan dal: main
+# Στον κλάδο main
+# На ветке main
+# На гілці main
+# На клон main
+# Текущая ветка: main
+# 位于分支 main
+# 位於分支 main
+# 현재 브랜치 main
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment)
+  (generated_comment
+    (text)
+    (branch))
+  (generated_comment
+    (text)
+    (branch))
+  (generated_comment
+    (text)
+    (branch))
+  (generated_comment
+    (text)
+    (branch))
+  (generated_comment
+    (text)
+    (branch))
+  (generated_comment
+    (text)
+    (branch))
+  (generated_comment
+    (text)
+    (branch))
+  (generated_comment
+    (text)
+    (branch))
+  (generated_comment
+    (text)
+    (branch))
+  (generated_comment
+    (text)
+    (branch))
+  (generated_comment
+    (text)
+    (branch))
+  (generated_comment
+    (text)
+    (branch))
+  (generated_comment
+    (text)
+    (branch))
+  (generated_comment
+    (text)
+    (branch))
+  (generated_comment
+    (text)
+    (branch))
+  (generated_comment
+    (text)
+    (branch))
+  (generated_comment
+    (text)
+    (branch))
+  (generated_comment
+    (text)
+    (branch))
+  (generated_comment
+    (text)
+    (branch))
+  (generated_comment
+    (text)
+    (branch))
+  (generated_comment
+    (text)
+    (branch))
+  (generated_comment
+    (text)
+    (branch)))
+
+================================================================================
+Translated detached heads
+================================================================================
+subject
+
+# Please enter the commit message for your changes. Lines starting
+# HEAD desacoplada en abc1234
+# HEAD desanexada em abc1234
+# HEAD destacada em abc1234
+# HEAD detached at abc1234
+# HEAD détachée sur abc1234
+# HEAD frånkopplad vid abc1234
+# HEAD losgelöst bei abc1234
+# HEAD odłączone na abc1234
+# HEAD scoite ag abc1234
+# HEAD scollegato su abc1234
+# HEAD separat a abc1234
+# HEAD terlepas pada abc1234
+# HEAD được tách rời tại abc1234
+# HEAD şurada ayrıldı: abc1234
+# HEAD відʼєднано на abc1234
+# HEAD отделён на abc1234
+# HEAD가 다음 위치에서 분리: abc1234
+# Αποσυνδεδεμένο HEAD στο abc1234
+# Отсоединённый указатель HEAD указывает на abc1234
+# Указателят „HEAD“ не е свързан и е при abc1234
+# 头指针分离于 abc1234
+# 開頭指標分離於 abc1234
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment)
+  (generated_comment
+    (text)
+    (branch))
+  (generated_comment
+    (text)
+    (branch))
+  (generated_comment
+    (text)
+    (branch))
+  (generated_comment
+    (text)
+    (branch))
+  (generated_comment
+    (text)
+    (branch))
+  (generated_comment
+    (text)
+    (branch))
+  (generated_comment
+    (text)
+    (branch))
+  (generated_comment
+    (text)
+    (branch))
+  (generated_comment
+    (text)
+    (branch))
+  (generated_comment
+    (text)
+    (branch))
+  (generated_comment
+    (text)
+    (branch))
+  (generated_comment
+    (text)
+    (branch))
+  (generated_comment
+    (text)
+    (branch))
+  (generated_comment
+    (text)
+    (branch))
+  (generated_comment
+    (text)
+    (branch))
+  (generated_comment
+    (text)
+    (branch))
+  (generated_comment
+    (text)
+    (branch))
+  (generated_comment
+    (text)
+    (branch))
+  (generated_comment
+    (text)
+    (branch))
+  (generated_comment
+    (text)
+    (branch))
+  (generated_comment
+    (text)
+    (branch))
+  (generated_comment
+    (text)
+    (branch)))
+
+================================================================================
+Translated new files
+================================================================================
+subject
+
+# Please enter the commit message for your changes. Lines starting
+#	berkas baru:   src/a.c
+#	comhad nua:   src/a.c
+#	fitxer nou:   src/a.c
+#	neue Datei:   src/a.c
+#	new file:   src/a.c
+#	nouveau fichier :   src/a.c
+#	novo ficheiro:   src/a.c
+#	nowy plik:   src/a.c
+#	nuevo archivo:   src/a.c
+#	nuevos archivos:   src/a.c
+#	nuovo file:   src/a.c
+#	ny fil:   src/a.c
+#	tập tin mới:   src/a.c
+#	yeni dosya:   src/a.c
+#	νέο αρχείο:   src/a.c
+#	нов файл:   src/a.c
+#	новий файл:   src/a.c
+#	новый файл:   src/a.c
+#	新文件：   src/a.c
+#	新檔案：   src/a.c
+#	새 파일:   src/a.c
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment)
+  (generated_comment
+    (change
+      kind: (new))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (new))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (new))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (new))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (new))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (new))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (new))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (new))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (new))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (new))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (new))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (new))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (new))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (new))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (new))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (new))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (new))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (new))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (new))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (new))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (new))
+    (filepath)))
+
+================================================================================
+Translated deletions
+================================================================================
+subject
+
+# Please enter the commit message for your changes. Lines starting
+#	borrado:   src/a.c
+#	borrados:   src/a.c
+#	borttagen:   src/a.c
+#	deleted:   src/a.c
+#	eliminado:   src/a.c
+#	eliminato:   src/a.c
+#	gelöscht:   src/a.c
+#	scriosta:   src/a.c
+#	silindi:   src/a.c
+#	supprimé :   src/a.c
+#	suprimit:   src/a.c
+#	terhapus:   src/a.c
+#	usunięto:   src/a.c
+#	đã xóa:   src/a.c
+#	διαγραφή:   src/a.c
+#	видалено:   src/a.c
+#	изтрит:   src/a.c
+#	удалено:   src/a.c
+#	删除：   src/a.c
+#	刪除：   src/a.c
+#	삭제함:   src/a.c
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment)
+  (generated_comment
+    (change
+      kind: (deleted))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (deleted))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (deleted))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (deleted))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (deleted))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (deleted))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (deleted))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (deleted))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (deleted))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (deleted))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (deleted))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (deleted))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (deleted))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (deleted))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (deleted))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (deleted))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (deleted))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (deleted))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (deleted))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (deleted))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (deleted))
+    (filepath)))
+
+================================================================================
+Translated modifications
+================================================================================
+subject
+
+# Please enter the commit message for your changes. Lines starting
+#	değiştirildi:   src/a.c
+#	geändert:   src/a.c
+#	modhnaithe:   src/a.c
+#	modificado:   src/a.c
+#	modificados:   src/a.c
+#	modificat:   src/a.c
+#	modificato:   src/a.c
+#	modified:   src/a.c
+#	modifié :   src/a.c
+#	terubah:   src/a.c
+#	zmieniono:   src/a.c
+#	ändrad:   src/a.c
+#	đã sửa:   src/a.c
+#	τροποποίηση:   src/a.c
+#	змінено:   src/a.c
+#	изменено:   src/a.c
+#	променен:   src/a.c
+#	修改：   src/a.c
+#	수정함:   src/a.c
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment)
+  (generated_comment
+    (change
+      kind: (modified))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (modified))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (modified))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (modified))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (modified))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (modified))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (modified))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (modified))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (modified))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (modified))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (modified))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (modified))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (modified))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (modified))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (modified))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (modified))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (modified))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (modified))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (modified))
+    (filepath)))
+
+================================================================================
+Translated renames
+================================================================================
+subject
+
+# Please enter the commit message for your changes. Lines starting
+#	athainmnithe:   src/a.c
+#	canviat de nom:   src/a.c
+#	namnbytt:   src/a.c
+#	nome mudado:   src/a.c
+#	renamed:   src/a.c
+#	renombrado:   src/a.c
+#	renombrados:   src/a.c
+#	renomeado:   src/a.c
+#	renommé :   src/a.c
+#	rinominato:   src/a.c
+#	terganti nama:   src/a.c
+#	umbenannt:   src/a.c
+#	yeniden adlandırıldı:   src/a.c
+#	zmieniono nazwę:   src/a.c
+#	đã đổi tên:   src/a.c
+#	μετονομασία:   src/a.c
+#	переименовано:   src/a.c
+#	перейменовано:   src/a.c
+#	преименуван:   src/a.c
+#	重命名：   src/a.c
+#	重新命名：   src/a.c
+#	이름 바꿈:   src/a.c
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment)
+  (generated_comment
+    (change
+      kind: (renamed))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (renamed))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (renamed))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (renamed))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (renamed))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (renamed))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (renamed))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (renamed))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (renamed))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (renamed))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (renamed))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (renamed))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (renamed))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (renamed))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (renamed))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (renamed))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (renamed))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (renamed))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (renamed))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (renamed))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (renamed))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (renamed))
+    (filepath)))
+
+================================================================================
+Translated type changes
+================================================================================
+subject
+
+# Please enter the commit message for your changes. Lines starting
+#	Typänderung:   src/a.c
+#	cambio de tipo:   src/a.c
+#	cambios de tipo:   src/a.c
+#	canviat de tipus:   src/a.c
+#	cineál cineál:   src/a.c
+#	modif. type :   src/a.c
+#	modifica tipo:   src/a.c
+#	tipe perubahan:   src/a.c
+#	tipo alterado:   src/a.c
+#	typbyte:   src/a.c
+#	typechange:   src/a.c
+#	türü değiştirildi:   src/a.c
+#	zmiana typu:   src/a.c
+#	đổi kiểu:   src/a.c
+#	đổi-kiểu:   src/a.c
+#	αλλαγή τύπου:   src/a.c
+#	змінено тип:   src/a.c
+#	изменен тип:   src/a.c
+#	смяна на вида:   src/a.c
+#	类型变更：   src/a.c
+#	類型變更：   src/a.c
+#	종류 바뀜:   src/a.c
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment)
+  (generated_comment
+    (change
+      kind: (typechange))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (typechange))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (typechange))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (typechange))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (typechange))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (typechange))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (typechange))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (typechange))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (typechange))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (typechange))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (typechange))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (typechange))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (typechange))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (typechange))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (typechange))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (typechange))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (typechange))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (typechange))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (typechange))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (typechange))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (typechange))
+    (filepath))
+  (generated_comment
+    (change
+      kind: (typechange))
+    (filepath)))
+
+================================================================================
+A change kind without a space followed by text is a file path
+================================================================================
+subject
+
+# Please enter the commit message for your changes. Lines starting
+#	modified:src/a.c
+#	new file:src/a.c
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment)
+  (generated_comment
+    (filepath))
+  (generated_comment
+    (change
+      kind: (new))
+    (filepath)))
+
+================================================================================
+Translated status: uptodate
+================================================================================
+subject
+
+# Please enter the commit message for your changes. Lines starting
+# Cabang Anda mutakhir dengan 'main'.
+# Dalınız 'main' ile güncel.
+# Dalınız "main" ile güncel.
+# Din gren är à jour med "main".
+# Din gren är à jour med ”main”.
+# Ihr Branch ist auf demselben Stand wie 'main'.
+# Il tuo branch è aggiornato rispetto a 'main'.
+# La vostra branca està al dia amb «main».
+# Nhánh của bạn đã cập nhật với 'main'.
+# Nhánh của bạn đã cập nhật với “main”.
+# O seu ramo está atualizado com 'main'.
+# Teu ramo está atualizado com 'main'.
+# Tu rama está actualizada con 'main'.
+# Twoja gałąź jest na bieżąco z „main”.
+# Tá do bhrainse cothrom le dáta le 'main'.
+# Votre branche est à jour avec 'main'.
+# Your branch is up to date with 'main'.
+# Ο κλάδος σας είναι ενήμερος με το 'main'.
+# Ваша ветка обновлена в соответствии с «main».
+# Ваша гілка не відрізняється від 'main'.
+# Ваша гілка не відрізняється від "main".
+# Клонът е обновен към „main“.
+# Эта ветка соответствует «main».
+# 您的分支与上游分支 'main' 一致。
+# 您的分支與上游分支 'main' 一致。
+# 브랜치가 'main'에 맞게 업데이트된 상태입니다.
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment)
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch)))
+
+================================================================================
+Translated status: behind
+================================================================================
+subject
+
+# Please enter the commit message for your changes. Lines starting
+# Cabang Anda di belakan 'main' oleh 2 komit, dan bisa di maju-cepatkan.
+# Cabang Anda di belakang 'main' oleh 2 komit, dan bisa di maju-cepatkan.
+# Dalınız 'main' dalından 2 işleme geride ve ileri sarılabilir.
+# Din gren ligger efter "main" med 2 incheckning, och kan snabbspolas.
+# Din gren ligger efter "main" med 2 incheckningar, och kan snabbspolas.
+# Din gren ligger efter ”main” med 2 incheckning, och kan snabbspolas.
+# Din gren ligger efter ”main” med 2 incheckningar, och kan snabbspolas.
+# Ihr Branch ist 2 Commit hinter 'main', und kann vorgespult werden.
+# Ihr Branch ist 2 Commits hinter 'main', und kann vorgespult werden.
+# Il tuo branch, rispetto a 'main', è indietro di 2 commit e ne posso eseguire il fast forward.
+# La vostra branca està 2 comissions per darrere de «main», i pot avançar-se ràpidament.
+# La vostra branca està 2 comissió per darrere de «main», i pot avançar-se ràpidament.
+# Nhánh của bạn đứng sau 'main' 2 lần chuyển giao, và có thể được chuyển-tiếp-nhanh.
+# Nhánh của bạn đứng đằng sau “main” 2 lần chuyển giao, và có thể được chuyển-tiếp-nhanh.
+# O seu ramo está atrás de 'main' por 2 commit, podendo ser atualizado com avanço rápido.
+# O seu ramo está atrás de 'main' por 2 commits, podendo ser atualizado com avanço rápido.
+# Teu ramo está atrás de 'main' por 2 memória, e pode ser avançado.
+# Teu ramo está atrás de 'main' por 2 memórias, e pode ser avançado.
+# Tu rama está detrás de 'main' por 2 commit, y puede ser avanzada rápido.
+# Tu rama está detrás de 'main' por 2 commits, y puede ser avanzada rápido.
+# Twoja gałąź jest za „main” o 2 zapis i może zostać przewinięta.
+# Twoja gałąź jest za „main” o 2 zapisy i może zostać przewinięta.
+# Twoja gałąź jest za „main” o 2 zapisów i może zostać przewinięta.
+# Tá do bhrainse taobh thiar de 'main' faoi 2 tiomantas, agus is féidir é a luasghéarú ar aghaidh.
+# Tá do bhrainse taobh thiar de 'main' faoi 2 tiomnuithe, agus is féidir é a luasghéarú ar aghaidh.
+# Votre branche est en retard sur 'main' de 2 commit, et peut être mise à jour en avance rapide.
+# Votre branche est en retard sur 'main' de 2 commits, et peut être mise à jour en avance rapide.
+# Your branch is behind 'main' by 2 commit, and can be fast-forwarded.
+# Your branch is behind 'main' by 2 commits, and can be fast-forwarded.
+# Ο κλάδος σας είναι πίσω από το 'main' κατά 2 υποβολές, και μπορεί να κάνει ταχεία προώθηση.
+# Ο κλάδος σας είναι πίσω από το 'main' κατά 2 υποβολή, και μπορεί να κάνει ταχεία προώθηση.
+# Ваша ветка отстает от «main» на 2 коммит и может быть перемотана вперед.
+# Ваша ветка отстает от «main» на 2 коммита и может быть перемотана вперед.
+# Ваша ветка отстает от «main» на 2 коммитов и может быть перемотана вперед.
+# Ваша гілка відстає від "main" на 2 коміт, і її можна перемотати вперед.
+# Ваша гілка відстає від "main" на 2 коміти, і її можна перемотати вперед.
+# Ваша гілка відстає від гілки 'main' на 2 комітів, і її можна перемотати вперед.
+# Ваша гілка відстає від гілки "main" на 2 комітів, і її можна перемотати вперед.
+# Ветка отстает от «main» на 2 коммит и может быть быстро перемотана.
+# Ветка отстает от «main» на 2 коммита и может быть быстро перемотана.
+# Ветка отстает от «main» на 2 коммитов и может быть быстро перемотана.
+# Клонът ви е с 2 подаване зад „main“ и може да бъде превъртян.
+# Клонът ви е с 2 подаване зад „main“ и може да се превърти.
+# Клонът ви е с 2 подавания зад „main“ и може да бъде превъртян.
+# Клонът ви е с 2 подавания зад „main“ и може да се превърти.
+# 您的分支落后 'main' 共 2 个提交，并且可以快进。
+# 您的分支落後 'main' 共 2 個提交，並且可以快轉。
+# 브랜치가 'main'보다 2개 커밋 뒤에 있고, 앞으로 돌릴 수 있습니다.
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment)
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (number)
+    (branch))
+  (generated_comment
+    (number)
+    (branch))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (number)
+    (branch))
+  (generated_comment
+    (number)
+    (branch))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (number)
+    (branch))
+  (generated_comment
+    (number)
+    (branch))
+  (generated_comment
+    (number)
+    (branch))
+  (generated_comment
+    (number)
+    (branch))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number)))
+
+================================================================================
+Translated status: ahead
+================================================================================
+subject
+
+# Please enter the commit message for your changes. Lines starting
+# Cabang Anda mendahului 'main' oleh 2 komit.
+# Dalınız 'main' dalından 2 işleme ileride.
+# Dalınız, "main" dalından 2 işleme ileride.
+# Din gren ligger före "main" med 2 incheckning.
+# Din gren ligger före "main" med 2 incheckningar.
+# Din gren ligger före ”main” med 2 incheckning.
+# Din gren ligger före ”main” med 2 incheckningar.
+# Ihr Branch ist 2 Commit vor 'main'.
+# Ihr Branch ist 2 Commits vor 'main'.
+# Il tuo branch è avanti rispetto a 'main' di 2 commit.
+# La vostra branca està 2 comissions per davant de «main».
+# La vostra branca està 2 comissió per davant de «main».
+# Nhánh của bạn đứng trước 'main' 2 lần chuyển giao.
+# Nhánh của bạn đứng trước “main” 2 lần chuyển giao.
+# O seu ramo está à frente de 'main' por 2 commit.
+# O seu ramo está à frente de 'main' por 2 commits.
+# Teu ramo está à frente de 'main' por 2 memória.
+# Teu ramo está à frente de 'main' por 2 memórias.
+# Tu rama está adelantada a 'main' por 2 commit.
+# Tu rama está adelantada a 'main' por 2 commits.
+# Twoja gałąź jest do przodu względem „main” o 2 zapis.
+# Twoja gałąź jest do przodu względem „main” o 2 zapisy.
+# Twoja gałąź jest do przodu względem „main” o 2 zapisów.
+# Tá do bhrainse chun tosaigh ar 'main' le tiomantais 2.
+# Tá do bhrainse chun tosaigh ar 'main' le tiomantas 2.
+# Votre branche est en avance sur 'main' de 2 commit.
+# Votre branche est en avance sur 'main' de 2 commits.
+# Your branch is ahead of 'main' by 2 commit.
+# Your branch is ahead of 'main' by 2 commits.
+# Ο κλάδος σας είναι μπροστά από το 'main' κατά 2 υποβολές.
+# Ο κλάδος σας είναι μπροστά από το 'main' κατά 2 υποβολή.
+# Ваша ветка опережает «main» на 2 коммит.
+# Ваша ветка опережает «main» на 2 коммита.
+# Ваша ветка опережает «main» на 2 коммитов.
+# Ваша гілка випереджає 'main' на 2 коміт.
+# Ваша гілка випереджає 'main' на 2 коміти.
+# Ваша гілка випереджає 'main' на 2 комітів.
+# Ваша гілка випереджає "main" на 2 коміт.
+# Ваша гілка випереджає "main" на 2 коміти.
+# Ваша гілка випереджає "main" на 2 комітів.
+# Клонът ви е с 2 подаване пред „main“.
+# Клонът ви е с 2 подавания пред „main“.
+# 您的分支領先 'main' 共 2 個提交。
+# 您的分支领先 'main' 共 2 个提交。
+# 브랜치가 'main'보다 2개 커밋만큼 앞에 있습니다.
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment)
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (number)
+    (branch))
+  (generated_comment
+    (number)
+    (branch))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (number)
+    (branch))
+  (generated_comment
+    (number)
+    (branch))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (number)
+    (branch))
+  (generated_comment
+    (number)
+    (branch))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number))
+  (generated_comment
+    (branch)
+    (number)))
+
+================================================================================
+Translated status: rebasing
+================================================================================
+subject
+
+# Please enter the commit message for your changes. Lines starting
+# Actualment esteu fent «rebase» de la branca «main» en «main».
+# Anda sedang mendasarkan ulang cabang 'main' pada 'main'.
+# Attualmente stai eseguendo il rebase del branch 'main' su 'main'.
+# Bạn hiện nay đang thực hiện việc “rebase” nhánh “main” trên “main”.
+# Bạn hiện đang thực hiện rebase (cải tổ) nhánh 'main' lên 'main'.
+# Du håller på att ombasera grenen "main" ovanpå "main".
+# Du håller på att ombasera grenen ”main” ovanpå ”main”.
+# Está a realizar rebase do ramo 'main' sobre 'main'.
+# Estás aplicando un rebase de la rama 'main' en 'main
+# Estás aplicando un rebase de la rama 'main' sobre 'main
+# Estás rebaseando ramo 'main' sobre 'main'.
+# Przestawiasz właśnie gałąź „main” na „main”.
+# Sie sind gerade beim Rebase von Branch 'main' auf 'main'.
+# Tá tú ag athbhunú brainse 'main' faoi láthair ar 'main'.
+# Vous êtes en train de rebaser la branche 'main' sur 'main'.
+# You are currently rebasing branch 'main' on 'main'.
+# Şu anda 'main' dalını 'main' üzerine yeniden temellendiriyorsunuz.
+# Αυτή τη στιγμή κάνετε rebase τον κλάδο 'main' στο 'main'.
+# В момента пребазирате клона „main“ върху „main“.
+# Вы сейчас перемещаете ветку «main» над «main».
+# Наразі ви перебазовуєте гілку 'main' на 'main'.
+# Наразі ви перебазовуєте гілку "main" на "main".
+# 您在執行將分支 'main' 重定基底到 'main' 的動作。
+# 您在执行将分支 'main' 变基到 'main' 的操作。
+# 현재 'main' 브랜치를 'main' 위로 리베이스하는 중입니다.
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment)
+  (generated_comment
+    (branch)
+    (branch))
+  (generated_comment
+    (branch)
+    (branch))
+  (generated_comment
+    (branch)
+    (branch))
+  (generated_comment
+    (branch)
+    (branch))
+  (generated_comment
+    (branch)
+    (branch))
+  (generated_comment
+    (branch)
+    (branch))
+  (generated_comment
+    (branch)
+    (branch))
+  (generated_comment
+    (branch)
+    (branch))
+  (generated_comment
+    (branch)
+    (branch))
+  (generated_comment
+    (branch)
+    (branch))
+  (generated_comment
+    (branch)
+    (branch))
+  (generated_comment
+    (branch)
+    (branch))
+  (generated_comment
+    (branch)
+    (branch))
+  (generated_comment
+    (branch)
+    (branch))
+  (generated_comment
+    (branch)
+    (branch))
+  (generated_comment
+    (branch)
+    (branch))
+  (generated_comment
+    (branch)
+    (branch))
+  (generated_comment
+    (branch)
+    (branch))
+  (generated_comment
+    (branch)
+    (branch))
+  (generated_comment
+    (branch)
+    (branch))
+  (generated_comment
+    (branch)
+    (branch))
+  (generated_comment
+    (branch)
+    (branch))
+  (generated_comment
+    (branch)
+    (branch))
+  (generated_comment
+    (branch)
+    (branch))
+  (generated_comment
+    (branch)
+    (branch)))
+
+================================================================================
+Translated status: interactive rebase
+================================================================================
+subject
+
+# Please enter the commit message for your changes. Lines starting
+# athbhunú idirghníomhach atá ar siúl; ar main
+# interactive rebase in progress; onto main
+# interaktiv ombasering pågår; ovanpå main
+# interaktives Rebase im Gange; auf main
+# rebasage interactif en cours ; sur main
+# rebase có tương tác đang được thực hiện; lên trên main
+# rebase interactivo en progreso; en main
+# rebase interactivo en progreso; sobre main
+# rebase interativo em curso; sobre main
+# rebase interattivo in corso su main
+# rebase ở chế độ tương tác đang được thực hiện; lên trên main
+# sedang mendasarkan ulang interaktif; ke main
+# trwa interaktywne przestawianie na main
+# «rebase» interactiu en curs; sobre main
+# şunun üzerine etkileşimli yeniden temellendirme sürmekte: main
+# εκτελείται διαδραστικό rebase, πάνω στο main
+# извършвате интерактивно пребазиране върху main
+# интерактивное перемещение в процессе; над main
+# триває інтерактивне перебазування на main
+# інтерактивне перебазовування в процесі; на main
+# 互動式重定基底動作正在進行中；至 main
+# 交互式变基操作正在进行中；至 main
+# 대화형 리베이스 진행 중. 갈 위치는 main
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment)
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch))
+  (generated_comment
+    (branch)))
+
+================================================================================
+A line that only starts like a status message
+================================================================================
+subject
+
+# Please enter the commit message for your changes. Lines starting
+# Your branch and main have diverged,
+# On branches: many
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject)
+  (generated_comment)
+  (generated_comment)
+  (generated_comment
+    (title)
+    (value)))
+
+================================================================================
+A type starting with "#" on the first line
+================================================================================
+#a: b
+
+--------------------------------------------------------------------------------
+
+(source
+  (subject
+    (prefix
+      (type))))

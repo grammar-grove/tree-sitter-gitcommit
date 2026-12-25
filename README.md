@@ -36,6 +36,9 @@ mise run lint
 mise run format
 ```
 
+git's translated messages are tables at the top of `src/scanner.c`, not tokens of the grammar: as tokens they made
+the generated lexer too large to compile to WebAssembly. Add a new translation there; `grammar.js` reads the tables.
+
 Change `grammar.js` and add a case under `test/corpus/` for every fix. Never rewrite published history: downstream
 pins commits by SHA.
 
